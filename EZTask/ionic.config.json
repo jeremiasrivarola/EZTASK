@@ -1,0 +1,7 @@
+{
+  "name": "EZTask",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
